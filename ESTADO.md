@@ -17,3 +17,5 @@ El portafolio de Carlos («Páginas web y automatizaciones»), publicado en http
 
 ## Archivos de referencia
 `agencia-carlos\claude\prompt_portafolio_carlos.md`.
+
+- 9-dic (seguridad 71): .gitignore ampliado. Informe: Paginas_webs/docs/seguridad.md.
